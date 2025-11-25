@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit person</title>
+</head>
+<body>
+
+<h1>Edit person</h1>
+
+<form th:action="@{|/people/${id}|}" method="post">
+    <label>First name:</label><br>
+    <input type="text" name="firstName" th:value="${person.firstName}" required><br><br>
+
+    <label>Last name:</label><br>
+    <input type="text" name="lastName" th:value="${person.lastName}" required><br><br>
+
+    <button type="submit">Save</button>
+</form>
+
+<a th:href="@{/people}">Back</a>
+
+</body>
+</html>
